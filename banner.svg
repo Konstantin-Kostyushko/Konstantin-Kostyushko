@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="234" viewBox="0 0 1080 234">
+<defs><linearGradient id="bg"><stop stop-color="#080e1a"/><stop offset="1" stop-color="#102a40"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#64e4ef" opacity=".22"/></pattern></defs>
+<rect width="1080" height="234" rx="18" fill="url(#bg)"/><path fill="url(#dots)" d="M732 0h330v234H732z"/>
+<g font-family="Arial, sans-serif"><text x="48" y="61" fill="#64e4ef" font-size="21" font-weight="bold" letter-spacing="4">BACKEND ENGINEER</text>
+<text x="45" y="130" font-weight="bold" font-size="50" fill="#f1f6ff">Kanstantsin Kastsiushka</text>
+<text x="48" y="184" font-size="26" fill="#c6d6eb">Node.js   ·   TypeScript   ·   NestJS</text></g>
+<g stroke="#64e4ef" stroke-linejoin="round" stroke-width="2"><path opacity="0.28" fill="#102a40" d="M886 115l101 49-101 49-101-49z"/><path opacity="0.46" fill="#102a40" d="M886 91l101 49-101 49-101-49z"/><path opacity="0.64" fill="#102a40" d="M886 67l101 49-101 49-101-49z"/><path opacity="0.8200000000000001" fill="#102a40" d="M886 43l101 49-101 49-101-49z"/><path opacity="1" fill="#102a40" d="M886 19l101 49-101 49-101-49z"/></g>
+<path stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" d="M865 57l-20 11 20 11m42-22 20 11-20 11m-14-29-14 36"/></svg>
